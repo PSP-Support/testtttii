@@ -11,7 +11,7 @@
 
 ## اجرای محلی
 
-Python 3.11 یا جدیدتر پیشنهاد می‌شود.
+این پروژه به Python 3.14 یا جدیدتر نیاز دارد؛ فایل `.python-version` نسخه سازگار را برای Railway مشخص می‌کند.
 
 ```bash
 pip install -r requirements.txt
@@ -32,6 +32,8 @@ python currency_bot.py
 2. در بخش **Variables** متغیر `BOT_TOKEN` را با توکن ربات تنظیم کن.
 3. Railway با استفاده از `Procfile` سرویس را به‌صورت Worker اجرا می‌کند.
 4. لاگ‌های Deploy را بررسی کن؛ پیام `Currency price bot started` نشان‌دهنده شروع برنامه است.
+
+Railway باید از Railpack یا Nixpacks با پشتیبانی Python 3.14 استفاده کند. اگر نسخه از فایل خوانده نشد، متغیر `RAILPACK_PYTHON_VERSION=3.14` را در Variables قرار بده.
 
 توکن را داخل کد یا GitHub قرار نده.
 
